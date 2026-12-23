@@ -50,3 +50,10 @@ test('only approved content is served, including hidden files', async () => {
   assert.deepEqual(actual.sort(), allow.sort())
   for (const path of actual) assert.ok(lstatSync('public/' + path).isFile())
 })
+
+test('www serves only the redirect and a safe fallback', async () => {
+  const { readdirSync, lstatSync } = await import('node:fs')
+  assert.deepEqual(readdirSync('www').sort(), ['_redirects', 'index.html'])
+  for (const name of readdirSync('www')) assert.ok(lstatSync('www/' + name).isFile())
+  assert.equal(read('www/_redirects', 'utf8').trim(), '/* https://big-tech.us/:splat 301')
+})
