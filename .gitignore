@@ -1,0 +1,22 @@
+.superpowers/
+.DS_Store
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.log
+.npmrc
+playwright-report/
+test-results/
+# Rebuilt from scripts/newsroom.html and scripts/build.mjs
+/public/*.html
+/public/*/index.html
+/public/version.json
+/public/license.txt
+/public/sitemap.xml
+/public/robots.txt

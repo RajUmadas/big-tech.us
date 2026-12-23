@@ -1,0 +1,19 @@
+{
+  "name": "big-tech-us",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "cards": "node scripts/cards.cjs",
+    "test": "node --test",
+    "check:browser": "node checks/browser.cjs",
+    "preview": "wrangler dev --local --ip 127.0.0.1 --port 8788",
+    "check:deploy": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.9.10",
+    "wrangler": "4.152.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "home": [
+    "Big Tech News Network",
+    "Five games. Zero fact checkers.",
+    "Dodge Congress, seat six CEOs, and get your press credentials. Five free browser games about the people explaining tech on TV.",
+    "hearing",
+    "Network special"
+  ],
+  "hearing": [
+    "Congressional Hearing",
+    "Who’s in charge of the cloud?",
+    "Play a tech CEO on the Hill. Dodge five questions and see how cable news spins every answer.",
+    "hearing",
+    "On the Hill"
+  ],
+  "dinner": [
+    "The State Dinner",
+    "Staff removes forks as CEOs take their seats.",
+    "Seat six tech CEOs at a fictional White House dinner. Every swap makes headlines.",
+    "dinner",
+    "White House"
+  ],
+  "apology": [
+    "Apology Generator",
+    "CEO deeply sorry you noticed.",
+    "Pick a scandal and dial up the corporate jargon. Generate a satirical apology you can save.",
+    "apology",
+    "Damage control"
+  ],
+  "blame": [
+    "Is It Big Tech’s Fault?",
+    "The algorithm made me do it.",
+    "Pick one of 25 everyday problems. Our fictional investigative desk will clear your name in one click.",
+    "blame",
+    "Fact check"
+  ],
+  "value": [
+    "What’s Your Data Worth?",
+    "Your search history just got an IPO.",
+    "Get a made-up valuation of your digital life. Shareholders applaud. Your cut is zero.",
+    "value",
+    "Money watch"
+  ]
+}
