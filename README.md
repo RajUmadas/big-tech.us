@@ -39,3 +39,7 @@ Answers stay in memory. The host sees normal requests for static files. Download
 See [release notes](RELEASE.md) for the deployment procedure. Public CI checks the code without production access. The site uses [Cloudflare Workers Static Assets](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/) with no Worker script, R2, D1 or paid services.
 
 [MIT license](LICENSE)
+
+## Repository access
+
+This is a public source mirror for readers. You can download, fork and adapt the code under the MIT license. External pull requests and public issue submissions are closed. Production releases are manual. The local development commands above run on your host and should only be used on trusted revisions.

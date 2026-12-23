@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+dir="$(cd "$(dirname "$0")" && pwd)"
+case "$(basename "$0")" in
+  pre-commit) set -- --staged ;;
+  pre-push) set -- --log-opts=--all ;;
+  *) echo "Install as pre-commit or pre-push first." >&2; exit 1 ;;
+esac
+exec gitleaks git --redact --no-banner --ignore-gitleaks-allow --config "$dir/gitleaks.toml" --gitleaks-ignore-path "$dir" "$@"

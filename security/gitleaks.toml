@@ -1,0 +1,14 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "cloudflare-assignment"
+description = "Cloudflare credential assignment"
+regex = '''(?i)(?:cloudflare_api_token|cf_api_token|cloudflare_api_key|cf_api_key|cloudflare_global_api_key|cloudflare_api_token_secret)["']?\s*[:=]\s*["']?([a-z0-9_-]{24,})'''
+secretGroup = 1
+
+[[rules]]
+id = "credential-assignment"
+description = "Likely embedded password or token"
+regex = '''(?i)(?:password|passwd|client_secret|access_token|refresh_token|api_key|api_token|auth_token)["']?\s*[:=]\s*["']?([a-z0-9_./+=-]{12,})'''
+secretGroup = 1

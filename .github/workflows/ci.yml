@@ -4,10 +4,14 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+concurrency:
+  group: newsroom-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
   check:
+    name: check
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
@@ -17,6 +21,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
+      - name: Audit workflow security offline
+        run: |
+          python3 -m venv "$RUNNER_TEMP/audit"
+          "$RUNNER_TEMP/audit/bin/pip" install --only-binary=:all: --require-hashes --no-deps -r security/workflow-tools.txt
+          "$RUNNER_TEMP/audit/bin/zizmor" --offline --no-config --persona auditor .github/workflows
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 24
